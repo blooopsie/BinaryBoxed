@@ -46,6 +46,7 @@ while index != len(prog):
         index += 1
     elif line == "vVV":
         index = stack.pop()
+        stack.append(index)
     elif line == "vVVv":
         a = stack.pop()
         b = stack.pop()
